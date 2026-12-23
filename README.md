@@ -1,168 +1,142 @@
-🎵 Hand Gesture Music Controller
+# 🎵 Hand Gesture Music Controller
 
-Control Music Using Hand Gestures | Python • OpenCV • MediaPipe
+**Control Music Using Hand Gestures | Python • OpenCV • MediaPipe**
 
 A real-time hand gesture-based music controller built using Python, Computer Vision, and audio processing technologies.
 
 The application detects and tracks hand landmarks, recognizes finger positions, maps gestures to musical chords, and plays corresponding sounds in real time.
 
-👨‍💻 Developer
+## 👨‍💻 Developer
 
-Hamza Riaz Khattak
+**Hamza Riaz Khattak**
 
-GitHub: @securityhamzariaz
+- GitHub: [@securityhamzariaz](https://github.com/securityhamzariaz)
+- LinkedIn: [Hamza Riaz Khattak](https://www.linkedin.com/in/hamzariazkhattak/)
 
-LinkedIn: Hamza Riaz Khattak
+## 🚀 Features
 
-🚀 Features
+- Real-time hand detection and tracking.
+- Hand landmark recognition.
+- Finger position analysis.
+- Gesture-to-chord mapping.
+- Real-time sound generation.
+- Interactive music playback.
 
-Real-time hand detection and tracking.
+## 🛠️ Technologies
 
-Hand landmark recognition.
+| Technology | Purpose |
+|---|---|
+| Python | Core programming |
+| OpenCV | Image processing |
+| MediaPipe | Hand tracking |
+| NumPy | Numerical operations |
+| Pygame | Audio playback |
 
-Finger position analysis.
+## ⚙️ How It Works
 
-Gesture-to-chord mapping.
+1. Webcam captures hand movements.
+2. OpenCV processes camera frames.
+3. MediaPipe detects hand landmarks.
+4. Finger positions are analyzed.
+5. Gestures are mapped to musical chords.
+6. NumPy and Pygame handle sound generation and playback.
 
-Real-time sound generation.
+## 📦 Installation
 
-Interactive music playback.
+### 1. Clone the Repository
 
-🛠️ Technologies
-
-Technology
-
-Purpose
-
-Python
-
-Core programming
-
-OpenCV
-
-Image processing
-
-MediaPipe
-
-Hand tracking
-
-NumPy
-
-Numerical operations
-
-Pygame
-
-Audio playback
-
-⚙️ How It Works
-
-Webcam captures hand movements.
-
-OpenCV processes camera frames.
-
-MediaPipe detects hand landmarks.
-
-Finger positions are analyzed.
-
-Gestures are mapped to musical chords.
-
-NumPy and Pygame handle sound generation and playback.
-
-📦 Installation
-
-1. Clone the Repository
-
+```bash
 git clone https://github.com/securityhamzariaz/Hand-Gesture-Music-Controller.git
+```
 
-2. Navigate to the Project
+### 2. Navigate to the Project
 
+```bash
 cd Hand-Gesture-Music-Controller
+```
 
-3. Create Virtual Environment
+### 3. Create Virtual Environment
 
+```bash
 python -m venv venv
+```
 
-4. Activate Environment
+### 4. Activate Environment
 
 Linux / Kali Linux:
 
+```bash
 source venv/bin/activate
+```
 
 Windows:
 
+```bash
 venv\Scripts\activate
+```
 
-5. Install Dependencies
+### 5. Install Dependencies
 
+```bash
 pip install opencv-python mediapipe numpy pygame
+```
 
-6. Run the Project
+### 6. Run the Project
 
+```bash
 python main.py
+```
 
-Replace main.py with your actual entry-point filename if necessary.
+*Replace `main.py` with your actual entry-point filename if necessary.*
 
-🎮 Usage
+## 🎮 Usage
 
-Connect your webcam.
+1. Connect your webcam.
+2. Launch the application.
+3. Place your hand in front of the camera.
+4. Perform supported hand gestures.
+5. The system recognizes your finger positions.
+6. Play musical chords through hand movements.
 
-Launch the application.
+## 🎯 Project Objectives
 
-Place your hand in front of the camera.
+- Explore Computer Vision applications.
+- Understand hand landmark detection.
+- Implement gesture recognition.
+- Integrate Python with audio processing.
+- Develop interactive human-computer experiences.
 
-Perform supported hand gestures.
+## 🔮 Future Improvements
 
-The system recognizes your finger positions.
+- Multiple-hand tracking.
+- More musical chords.
+- Custom gesture mapping.
+- MIDI integration.
+- Improved gesture recognition.
+- Interactive graphical interface.
 
-Play musical chords through hand movements.
-
-🎯 Project Objectives
-
-Explore Computer Vision applications.
-
-Understand hand landmark detection.
-
-Implement gesture recognition.
-
-Integrate Python with audio processing.
-
-Develop interactive human-computer experiences.
-
-🔮 Future Improvements
-
-Multiple-hand tracking.
-
-More musical chords.
-
-Custom gesture mapping.
-
-MIDI integration.
-
-Improved gesture recognition.
-
-Interactive graphical interface.
-
-🎥 YouTube Demonstration
+## 🎥 YouTube Demonstration
 
 Watch the complete project demonstration:
-https://www.youtube.com/watch?v=BSaX29nid3I
 
-▶ Watch Project on YouTube
+**[▶ Watch Project on YouTube](YOUR_YOUTUBE_VIDEO_LINK)**
 
-🤝 Contributions
+## 🤝 Contributions
 
 Suggestions, feedback, and contributions are welcome.
 
 Feel free to fork this repository and submit a pull request.
 
-📜 License
+## 📜 License
 
 This project is developed for educational and learning purposes.
 
 Add an appropriate open-source license if you wish to distribute it under specific terms.
 
+---
+
 ⭐ If you find this project interesting, consider giving the repository a star!
 
-Developed by Hamza Riaz Khattak
+**Developed by Hamza Riaz Khattak**
 
-#Python #OpenCV #MediaPipe #ComputerVision #Pygame #securityhamzariaz #hamzariazkhattak
+`#Python` `#OpenCV` `#MediaPipe` `#ComputerVision` `#Pygame`
