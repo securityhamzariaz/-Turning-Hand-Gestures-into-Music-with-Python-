@@ -11,7 +11,7 @@ The application detects and tracks hand landmarks, recognizes finger positions, 
 **Hamza Riaz Khattak**
 
 - GitHub: [@securityhamzariaz](https://github.com/securityhamzariaz)
-- LinkedIn: [Hamza Riaz Khattak](https://www.linkedin.com/in/hamzariazkhattak/)
+- LinkedIn: [Hamza Riaz Khattak]([https://www.linkedin.com/in/hamzariazkhattak/](https://lnkd.in/p/dWrxQANd))
 
 ## 🚀 Features
 
@@ -119,7 +119,7 @@ python main.py
 
 Watch the complete project demonstration:
 
-**[▶ Watch Project on YouTube](YOUR_YOUTUBE_VIDEO_LINK)**
+**[▶ Watch Project on YouTube](https://www.youtube.com/watch?v=BSaX29nid3I)**
 
 ## 🤝 Contributions
 
